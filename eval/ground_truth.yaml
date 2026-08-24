@@ -1,0 +1,289 @@
+items:
+- source_id: '303957'
+  fingerprint: 1c2436c6313fc58e8c87657aa64b312c3eb6fe7e1a23e553e1648402953fe86d
+  source: public_job
+  company: 정보통신정책연구원
+  title: 2026년 계약직연구원 공개채용(인공지능 서비스 이용자보호 정책 연구)
+  location: 충북
+  job_category: 사업관리
+  should_include: false
+  reason: 기술 개발이 아닌 정책·제도 연구
+  bucket: boundary_ambiguous
+  filter_verdict_at_pick: ambiguous
+  filter_rejection_at_pick: null
+- source_id: '303887'
+  fingerprint: e3b877dc4806575c837961ebc65bbc5d4dfa0916e0dd8e75f7b61d32ae0e823c
+  source: public_job
+  company: 한전KDN
+  title: 한전KDN(주) 「AI기반 무정전활선작업 무인화 로봇플랫폼 개발 및 실증」연구과제 프로젝트계약근로자 채용공고
+  location: 대전,전남광주
+  job_category: 정보통신
+  should_include: true
+  reason: 산업 현장 AI 기반 개발 R&D, 대상 지역(충청) 포함
+  bucket: boundary_ambiguous
+  filter_verdict_at_pick: ambiguous
+  filter_rejection_at_pick: null
+- source_id: '304092'
+  fingerprint: 43cb86359938d21410227125d05be69645ccd3fd4116b7144409edb28e86d1de
+  source: public_job
+  company: 한국교통안전공단
+  title: 2026년 한국교통안전공단 개방형직위(AI서비스개발) 공모
+  location: 경북
+  job_category: 정보통신
+  should_include: false
+  reason: 직무 내용은 관련 있으나 대상 지역(수도권·충청) 밖
+  bucket: boundary_region_ok_content
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: region_mismatch
+- source_id: '303851'
+  fingerprint: 33d2371652835e6690b4aba32a3bfb4a978124c97aea234cb3df78b46c4bca14
+  source: public_job
+  company: 동남권원자력의학원
+  title: '[직원채용] 동남권원자력의학원 박사후 연수연구원(첨단방사선AI융합연구팀) 공개 채용'
+  location: 부산
+  job_category: 연구
+  should_include: false
+  reason: 직무 내용은 관련 있으나 대상 지역 밖
+  bucket: boundary_region_ok_content
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: region_mismatch
+- source_id: '304132'
+  fingerprint: e1956f3e26344851f52f99f4d7451e11bb005d609cdf41d40d324a8b56dcfdb5
+  source: public_job
+  company: 한국수자원공사
+  title: '[한국수자원공사] 청주권지사 단기계약근로자(기술관리 설비운영_배출수 처리시설) 채용 공고(육아휴직 대체인력)'
+  location: 충북
+  job_category: 기계,전기.전자,정보통신,환경.에너지.안전
+  should_include: false
+  reason: 설비 운영 직무, 데이터·AI 요소 없음
+  bucket: boundary_no_match_near
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: no_match
+- source_id: '304149'
+  fingerprint: 12067dacb176746d068ff1aa1baab0d631e80d7e8c12073f6657a85fe5ff66be
+  source: public_job
+  company: (재)우체국물류지원단
+  title: 2026년도 우체국물류지원단 4분기 정기채용(공무직_소포) 공고
+  location: 서울
+  job_category: 운전.운송
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304148'
+  fingerprint: b2446a01f83e6d4b46050daa45cd4e7950ceedb64122951b5e565b6e43e37fb7
+  source: public_job
+  company: (재)우체국물류지원단
+  title: 2026년도 우체국물류지원단 4분기 정기채용(기술직 마케팅, 선임급) 공고
+  location: 서울
+  job_category: 경영.회계.사무,영업판매
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304147'
+  fingerprint: bc1c25ad7773bfa0fc91ec15d821bd6b877fc39910d4b6c8410f22d7a6c999e0
+  source: public_job
+  company: (재)우체국물류지원단
+  title: 2026년도 우체국물류지원단 4분기 정기채용(기술직 안전, 선임급) 공고
+  location: 서울
+  job_category: 경영.회계.사무,환경.에너지.안전
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304146'
+  fingerprint: 48b791aaf46ec6a1be429d1df8fa017e4c184662af41fd0a0175a30317cb94b0
+  source: public_job
+  company: (재)우체국물류지원단
+  title: 2026년도 우체국물류지원단 4분기 정기채용(사무직 행정, 5급) 공고
+  location: 서울
+  job_category: 경영.회계.사무
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304145'
+  fingerprint: d7159a27e862d7564dd84be89323c97eb3634244363b271b139fbea537263f82
+  source: public_job
+  company: (재)우체국물류지원단
+  title: 2026년도 우체국물류지원단 4분기 정기채용(개방형직위_원주사업소장) 공고
+  location: 강원
+  job_category: 사업관리,경영.회계.사무,운전.운송
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304144'
+  fingerprint: ab762ac73da71766ae24a9194878daf3b9349cb264d7a3c579136ca6d828b77b
+  source: public_job
+  company: (재)우체국물류지원단
+  title: 2026년도 우체국물류지원단 4분기 정기채용(개방형직위_운송사업처장) 공고
+  location: 서울
+  job_category: 사업관리,경영.회계.사무
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304143'
+  fingerprint: 104da8e12489f352d77515fc5ff957fc38959e535bd089bdfd6843ecb686ef21
+  source: public_job
+  company: 세종학당재단
+  title: 2026년 세종학당재단 하반기 무기계약직, 일반계약직 채용 공고
+  location: 서울
+  job_category: 사업관리,경영.회계.사무,교육.자연.사회과학
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304140'
+  fingerprint: 4ec532d52b49802976799c7747bfd7b9fbcfb769ae4d0c98d9973749d0152201
+  source: public_job
+  company: 대한적십자사
+  title: 경인권역재활병원 비정규직(기간제) 간호조무사 채용 공고(2026.10.1.임용)
+  location: 인천
+  job_category: 보건.의료
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304139'
+  fingerprint: 3447c513e5a56bda16cbce8a2af230b05738401284fd9948476be966814f1ce8
+  source: public_job
+  company: 대한적십자사
+  title: 경인권역재활병원 정규직 간호사 채용 공고(2026.10.1.임용)
+  location: 인천
+  job_category: 보건.의료
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304137'
+  fingerprint: 0c34973563df6dcdba64910e173b6d60e44539e287ff257bac0fe5d5416fa885
+  source: public_job
+  company: 대한체육회
+  title: '[대한체육회] 4차 계약직 직원 공개채용(사무행정, 조리사, 간호사)'
+  location: 서울,강원,충북
+  job_category: 경영.회계.사무,보건.의료,음식서비스
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304133'
+  fingerprint: 2add8c0616b748d99bbe0ee3ae98a422ae2bac9d21cacd5018fbae2d431c15e7
+  source: public_job
+  company: 한국수자원공사
+  title: '[한국수자원공사] 청주권지사 단기계약근로자(사무관리_국유재산 관리) 채용 공고'
+  location: 충북
+  job_category: 경영.회계.사무
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304129'
+  fingerprint: aa3a1ae70f0a78b65d1ed4103078c9785e9d731193aa5daba8a17a3f9ff3fffb
+  source: public_job
+  company: (재)우체국물류지원단
+  title: 우체국물류지원단 경인지사 부천,안양사업소 기간제(운전직) 채용 공고
+  location: 경기
+  job_category: 운전.운송
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304127'
+  fingerprint: 8defa1e4c2737f26a26f849a23f413315746d269612c7a1acbdc8bbc14b674ce
+  source: public_job
+  company: 국립공원공단
+  title: 국립공원공단 기간제(사무행정) 직원 채용
+  location: 강원
+  job_category: 경영.회계.사무,문화.예술.디자인.방송
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304126'
+  fingerprint: c688360737ec5c4a7322d14b129ae84852576e1ee0f085c70054a8c4f5f6a774
+  source: public_job
+  company: 근로복지공단
+  title: '[정선병원] 의료직(간호사) 6급 직원 채용 공고'
+  location: 강원
+  job_category: 보건.의료
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304124'
+  fingerprint: 59ad451b0db3345c8682724d44f3900493ee92c9dd3eeea9fb0e2e0889b09a20
+  source: public_job
+  company: 국가유산진흥원
+  title: 2026년 국가유산진흥원 하반기 직원 채용
+  location: 서울,인천,전남광주,경북,해외
+  job_category: 사업관리,경영.회계.사무,문화.예술.디자인.방송,영업판매,경비.청소,음식서비스,기계,식품가공,연구
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304123'
+  fingerprint: 86c97a0d3f44375b55987ed5714a05c97b9c6c344cbd4c0abbe2d60a8feeec28
+  source: public_job
+  company: 공간정보품질관리원
+  title: 공간정보품질관리원 2026년 제3차 채용(기간제,청년인턴,휴직대체) 공고
+  location: 서울,경기
+  job_category: 경영.회계.사무,교육.자연.사회과학,운전.운송,건설
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304121'
+  fingerprint: 28c5c3e0ee1b7aa1c15c76d55a629e9975ca69b8b3587e229a6115f4217e3be6
+  source: public_job
+  company: 한전KPS(주)
+  title: 한전KPS(주)남제주사업소 복합ST&HRSG 계획예방정비공사 단기노무원 채용 공고
+  location: 제주
+  job_category: 경영.회계.사무,경비.청소,기계,전기.전자,환경.에너지.안전
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '304116'
+  fingerprint: 1e7d50bee627af6514fffd0618265f1edb64960771ffb6ae34dcde9d8f751a44
+  source: public_job
+  company: 한국언론진흥재단
+  title: 한국언론진흥재단 2026년 2차 체험형 청년인턴(대구지사) 채용 공고
+  location: 대구
+  job_category: 사업관리,경영.회계.사무,교육.자연.사회과학,문화.예술.디자인.방송
+  should_include: false
+  reason: 물류·간호·행정 등 직무 조건 불일치
+  bucket: clear_negative
+  filter_verdict_at_pick: reject
+  filter_rejection_at_pick: hard_negative
+- source_id: '300613'
+  fingerprint: 2ec4a97dcbf5f5764ad599ae77bccdd188ddb2719643e95e60229da164b403f8
+  source: public_job
+  company: 충남대학교병원
+  title: '[대전] 충남대학교병원 2026년 전문계약직(의료기기연구개발) 공개채용 공고(상시)'
+  location: 대전
+  job_category: 보건.의료
+  should_include: null
+  reason: ''
+  bucket: boundary_ambiguous
+  filter_verdict_at_pick: ambiguous
+  filter_rejection_at_pick: null
